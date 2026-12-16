@@ -1,10 +1,10 @@
 {
   "appUpdate": {
-    "versionCode": 448,
-    "versionName": "4.4.8",
-    "apkUrl": "https://github.com/morpius02-web/letsingoke/releases/download/v4.4.8/LetSingOke.v4.4.8.apk",
+    "versionCode": 449,
+    "versionName": "4.4.9",
+    "apkUrl": "https://github.com/morpius02-web/letsingoke/releases/download/v4.4.9/LetSingOke.v4.4.9.apk",
     "forceUpdate": true,
-    "changelog": "What's New in v4.4.8\n\nOptimization\n\nRemoved unused test audio asset from the APK package.\nLocation and Wi-Fi are no longer required device features, so the app can install on more devices.\n\nCompatibility\n\nVersion code bumped to 448 for the in-place update channel.\n\nNote\n\nThis build keeps the same signing certificate as v4.4.7, so existing installs can update without uninstalling."
+    "changelog": "What's New in v4.4.9\n\nStream Oke\n\nRemoved the Ani Oke tile from Stream Oke. Stream Oke now has only YouTube Oke, IPTV Oke and Movie Oke, and the portrait tile grid is fixed for three tiles.\n\nMovie Oke\n\nRemoved the leftover Ani Oke bridge script.\n\nCompatibility\n\nVersion code bumped to 449 for the in-place update channel.\n\nNote\n\nThis build keeps the same signing certificate as v4.4.8, so existing installs can update without uninstalling."
   },
   "files": [
     {

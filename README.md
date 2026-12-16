@@ -2,19 +2,15 @@
 
 A modern karaoke player for Android. Sing along with your own song files, search karaoke videos on YouTube, get scored on your pitch, challenge a friend in Battle Mode, play music mini games, play classic arcade games, watch movies and live TV, and record your performance with video and lyrics.
 
-**Current version:** 4.4.5 · versionCode 445
+**Current version:** 4.4.9 · versionCode 449
 
 ---
 
-## 🆕 What's new in 4.4.5
+## 🆕 What's new in 4.4.9
 
-- **Melody Jukebox** — New music-only player with selectable melody voices, synced lyrics, volume control and playlists. Replaces the old Rankings tile on the home menu; rankings are still available from song search.
-- **Song search & playlists** — Search by title, artist or code from the song list and player side panel. Play Now, Play All, Reserve Song, Add to / Create / Delete Playlist, Recently Added, and a top-50 Rankings view.
-- **Stream Oke audio** — Loudness booster for YouTube Oke, Anioke, IPTV, Movie Oke and Native Player, with smooth limiting and no clipping. Media volume is pinned to max while streaming and restored on exit.
-- **IPTV Oke** — HLS streams now always run through hls.js so the loudness stage can reach them, with automatic fallback to the platform player if hls.js cannot handle a stream.
-- **Beat Drop Oke** — New search bar in the built-in song panel, plus improved D-pad navigation between the search field and song rows.
-- **TV navigation** — Sharper focus ring, reattached focus borders and more reliable D-pad movement across the menu, search and side panel.
-- **Privacy** — App data is no longer included in cloud or ADB backups (`allowBackup=false`).
+- **Stream Oke** — The Ani Oke tile is gone from the Stream Oke hub. Stream Oke is now just YouTube Oke, IPTV Oke and Movie Oke, with the portrait tile grid fixed for three tiles.
+- **Movie Oke** — Removed the leftover Ani Oke bridge script, so Movie Oke no longer waits for anime handoff data that Stream Oke no longer sends.
+- **Smaller and cleaner** — Less dead code shipped inside the Stream Oke pages.
 
 ---
 
@@ -76,19 +72,10 @@ Watch live channels with a country filter and full-screen playback.
 - **HLS through hls.js** for readable audio and the shared loudness stage, with a fallback to the native player for streams hls.js cannot handle
 
 ### 🌐 Stream Oke
-Watch streamed video inside the app, with a hub for every source: YouTube Oke, IPTV Oke, Movie Oke and Ani Oke. Each service now has its own tile colour and top strip.
+Watch streamed video inside the app, with a hub for every source: YouTube Oke, IPTV Oke and Movie Oke. Each service has its own tile colour and top strip.
 - **Consistent volume across sources** — a soft-knee loudness stage (~+5 dB, no hard clipping) lifts streams to the level of the native player
 - Media volume is pinned to max while in a Stream Oke player and restored to the previous level when you leave
 - The booster only attaches to readable (same-origin or MSE blob) media, so cross-origin streams never go silent
-
-### 🍥 Ani Oke
-Anime and series playback with the same player controls as the rest of Stream Oke.
-- Episode and season browsing, with the next episode one press away
-- Subtitles and audio track selection per title
-- Quality selection, with **DASH and HLS** playback for smooth streaming
-- Buffer handoff fixed for sources that hide the stream behind a bridge URL
-- Loudness stage attaches once hls.js/dash.js feeds the element, so stream volume matches the karaoke player
-- Full remote control: play / pause, seek, subtitles, audio, quality, next episode
 
 ### 🎮 Oke Arcade
 Four music mini games, each playable on phone, tablet, and TV.
