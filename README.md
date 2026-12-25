@@ -2,15 +2,19 @@
 
 A modern karaoke player for Android. Sing along with your own song files, search karaoke videos on YouTube, get scored on your pitch, challenge a friend in Battle Mode, play music mini games, play classic arcade games, watch movies and live TV, and record your performance with video and lyrics.
 
-**Current version:** 4.4.9 · versionCode 449
+**Current version:** 4.4.14 · versionCode 454
 
 ---
 
-## 🆕 What's new in 4.4.9
+## 🆕 What's new in 4.4.14
 
-- **Stream Oke** — The Ani Oke tile is gone from the Stream Oke hub. Stream Oke is now just YouTube Oke, IPTV Oke and Movie Oke, with the portrait tile grid fixed for three tiles.
-- **Movie Oke** — Removed the leftover Ani Oke bridge script, so Movie Oke no longer waits for anime handoff data that Stream Oke no longer sends.
-- **Smaller and cleaner** — Less dead code shipped inside the Stream Oke pages.
+- **Movie Oke server fixed** — Movie Oke no longer shows the "Server only returned an app-upgrade notice video" error. It now resolves real playable H.264 MP4 streams from the MovieBox TV BFF, with DASH as a fallback, instead of the 23-second dummy clip.
+- **Movies, TV Series and Filters load again** — Fixed signed POST requests from the app (Content-Type and Content-Length now match the signature), so lists no longer fail with "Cannot reach the movie server".
+- **No more `NaN min`** — Movie details with text durations such as `1h 26m` or `2h 21m` now display correctly.
+- **Cleaner home** — The "Year-End Mega Sale" promo banner no longer appears as a playable series.
+- **Updated Movie Oke server** — Current MovieBox API signing, real DASH manifest resolution, and a TV BFF H.264 source.
+
+> Earlier in 4.4.9: the Ani Oke tile was removed from the Stream Oke hub, leaving YouTube Oke, IPTV Oke and Movie Oke.
 
 ---
 
@@ -56,6 +60,8 @@ Browse, search, and watch movies and TV series.
 - **Scale option** in the player menu: Fit, Fill, or Stretch to your screen
 - **Poster previews** while the library loads, with a proper D-pad dialog system
 - **Adaptive quality cap** for low-RAM devices
+- **Real H.264 MP4 streams first**, DASH as fallback — plays on phones, tablets and Android TV without HEVC trouble
+- **Working Movies / TV Series / Filters lists** — signed requests from the app are accepted by the MovieBox API
 - Download titles for offline viewing
 - Fast, smooth browsing with instant loading from the last session and prefetching of details
 - **Faster first open:** Movie Oke is warmed up in the background shortly after the app starts

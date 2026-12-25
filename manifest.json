@@ -1,10 +1,10 @@
 {
   "appUpdate": {
-    "versionCode": 449,
-    "versionName": "4.4.9",
-    "apkUrl": "https://github.com/morpius02-web/letsingoke/releases/download/v4.4.9/LetSingOke.v4.4.9.apk",
+    "versionCode": 454,
+    "versionName": "4.4.14",
+    "apkUrl": "https://github.com/morpius02-web/letsingoke/releases/download/v4.4.14/LetSingOke.v4.4.14.apk",
     "forceUpdate": true,
-    "changelog": "What's New in v4.4.9\n\nStream Oke\n\nRemoved the Ani Oke tile from Stream Oke. Stream Oke now has only YouTube Oke, IPTV Oke and Movie Oke, and the portrait tile grid is fixed for three tiles.\n\nMovie Oke\n\nRemoved the leftover Ani Oke bridge script.\n\nCompatibility\n\nVersion code bumped to 449 for the in-place update channel.\n\nNote\n\nThis build keeps the same signing certificate as v4.4.8, so existing installs can update without uninstalling."
+    "changelog": "What's New in v4.4.14\n\nMovie Oke\n\nFixed the Movie Oke server error and the app-upgrade notice video. Movie Oke now resolves real playable H.264 MP4 streams (with DASH as fallback) instead of the 23-second dummy clip.\n\nFixed signed requests from the app (Movies, TV Series and Filters lists were failing with Cannot reach the movie server).\n\nFixed movie details showing NaN min for titles with text durations such as 1h 26m.\n\nRemoved the Year-End Mega Sale promo banner from showing as a playable series.\n\nServer\n\nUpdated the Movie Oke server to the current MovieBox API signing and added the TV BFF stream source.\n\nCompatibility\n\nVersion code bumped to 454 for the in-place update channel.\n\nNote\n\nThis build keeps the same signing certificate as v4.4.13, so existing installs can update without uninstalling."
   },
   "files": [
     {
