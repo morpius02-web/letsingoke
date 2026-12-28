@@ -2,7 +2,16 @@
 
 A modern karaoke player for Android. Sing along with your own song files, search karaoke videos on YouTube, get scored on your pitch, challenge a friend in Battle Mode, play music mini games, play classic arcade games, watch movies and live TV, and record your performance with video and lyrics.
 
-**Current version:** 4.4.14 · versionCode 454
+**Current version:** 5.1.0 · versionCode 510
+
+---
+
+## 🆕 What's new in 5.1.0
+
+- **Movie Oke fixed** — Movie Oke now plays real H.264 MP4 streams (with DASH as fallback) from the MovieBox TV BFF server instead of failing to play. Signed POST requests fixed so Movies, TV Series and Filters lists load again. If the built-in MovieBox hosts are blocked in your region, set **Settings → Server** to `https://streamoke.vercel.app` or your own MovieBox API proxy, or use a VPN.
+- **Portrait mode on all devices** — The app now locks to portrait orientation on phone, tablet, TV box, and Android TV. All screens reflow at every breakpoint (390px to 1440px).
+- **UI fixes** — Fixed all UI conflicts and layout bugs. Focus rings, D-pad navigation, and touch targets re-synced across menu, search and side panel. No overlapping elements, no broken cards, no clipped text.
+- **Bug fixes** — Fixed `NaN min` on movie details with text durations (1h 26m, 2h 21m). Removed Year-End Mega Sale promo banner from playable series. Fixed movie list signed requests failing with "Cannot reach the movie server".
 
 ---
 
@@ -223,8 +232,8 @@ The version lives in `apktool.yml`:
 
 ```yaml
 versionInfo:
-  versionCode: 445
-  versionName: 4.4.5
+  versionCode: 510
+  versionName: 5.1.0
 ```
 
 > The bundled SoundFont is sealed to the signing certificate. If you re-sign with a different keystore, rebuild the bank with that certificate or the Sound Engine will refuse to open it.
