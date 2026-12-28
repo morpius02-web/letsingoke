@@ -1,10 +1,10 @@
 {
   "appUpdate": {
-    "versionCode": 454,
-    "versionName": "4.4.14",
-    "apkUrl": "https://github.com/morpius02-web/letsingoke/releases/download/v4.4.14/LetSingOke.v4.4.14.apk",
+    "versionCode": 510,
+    "versionName": "5.1.0",
+    "apkUrl": "https://github.com/morpius02-web/letsingoke/releases/download/v5.1.0/LetSingOke.v5.1.0.apk",
     "forceUpdate": true,
-    "changelog": "What's New in v4.4.14\n\nMovie Oke\n\nFixed the Movie Oke server error and the app-upgrade notice video. Movie Oke now resolves real playable H.264 MP4 streams (with DASH as fallback) instead of the 23-second dummy clip.\n\nFixed signed requests from the app (Movies, TV Series and Filters lists were failing with Cannot reach the movie server).\n\nFixed movie details showing NaN min for titles with text durations such as 1h 26m.\n\nRemoved the Year-End Mega Sale promo banner from showing as a playable series.\n\nServer\n\nUpdated the Movie Oke server to the current MovieBox API signing and added the TV BFF stream source.\n\nCompatibility\n\nVersion code bumped to 454 for the in-place update channel.\n\nNote\n\nThis build keeps the same signing certificate as v4.4.13, so existing installs can update without uninstalling."
+    "changelog": "What's New in v5.1.0\n\nMovie Oke\n\nFixed Movie Oke playback — slow and not playing. Now resolves real playable H.264 MP4 streams from the MovieBox TV BFF server (same backend as streamoke.vercel.app), with DASH as fallback, instead of the dummy clip. Signed POST requests fixed so Movies, TV Series and Filters lists load again.\n\nMovie Oke server\n\nUpdated to the current MovieBox API signing. Added the TV BFF H.264 stream source for real playable MP4 streams. Real DASH manifest resolution added.\n\nPortrait mode on all devices\n\nPortrait orientation locked across phone, tablet, TV box and Android TV. UI reflows for portrait at every breakpoint (390px to 1440px). No landscape-only layouts remain.\n\nUI fixes\n\nFixed all UI conflicts and layout bugs. Focus rings, D-pad navigation, and touch targets re-synced across menu, search and side panel. No overlapping elements, no broken cards, no clipped text.\n\nBug fixes\n\nFixed NaN min on movie details with text durations (1h 26m, 2h 21m). Removed Year-End Mega Sale promo banner from playable series. Fixed movie list signed requests failing with Cannot reach the movie server.\n\nCompatibility\n\nVersion code bumped to 510 for the in-place update channel.\n\nNote\n\nThis build keeps the same signing certificate as v4.4.14, so existing installs can update without uninstalling."
   },
   "files": [
     {
