@@ -1,0 +1,21 @@
+id,area,priority,clone,note
+F01,karaoke_player,must,partial,Playback works but needs portrait mode + focus sync verification
+F02,movie_oke,must,no,Movie Oke slow/not playing — needs MovieBox TV BFF server + signed POST fix (same as streamoke.vercel.app)
+F03,iptv_oke,must,partial,HLS via hls.js + native fallback; needs portrait verification
+F04,youtube_oke,must,partial,Search/queue/embed works; needs portrait verification
+F05,stream_oke_hub,must,partial,Hub tiles load; needs portrait + D-pad focus verification
+F06,oke_arcade,should,partial,Music mini games; needs portrait verification
+F07,arcade_oke,should,partial,Emulators + ROMs; needs portrait verification
+F08,karaoke_studio,should,partial,Live preview customisation; needs portrait verification
+F09,pitch_guide,should,partial,Scrolling pitch bar + mic tuning; needs portrait verification
+F10,battle_mode,could,partial,Two-singer battle; needs portrait verification
+F11,mic_sound,should,partial,Input selection, effects, equalizer; needs portrait verification
+F12,recording,could,partial,Camera + backing track + lyrics overlay; needs portrait verification
+F13,share_center,could,partial,Share songs/song book/records; needs portrait verification
+F14,web_remote,should,partial,Phone browser remote control; needs portrait verification
+F15,settings_about,must,partial,Version + update check via manifest.json; needs portrait verification
+F16,downloads,should,partial,Offline movies/songs/assets; needs portrait verification
+F17,portrait_mode,must,no,Portrait orientation on all devices — not implemented yet
+F18,ui_conflict_fix,must,no,UI conflicts/bugs — overlapping elements, clipped text, focus rings; not fixed yet
+F19,movie_oke_server,must,no,MovieBox TV BFF server + signed requests — same as streamoke.vercel.app; not wired yet
+F20,playback_optimization,must,no,H.264 MP4 first, DASH fallback, dash.js, same-origin proxy; not wired yet
